@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(171, 231, 171);
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+    .btn{
+        flex-direction:row;
+        height: 50px;
+        width: 50px;
+    }
+
+    .game-button{
+        background-color: rgb(171, 231, 171);
+        border-radius: 50%;
+        border: none;
+        width: 120px;
+        height: 120px;
+        cursor: pointer;
+        margin-right: 10px;
+    }
+
+
+    .restore { 
+        background-color: rgb(171, 231, 171);
+        height: 40px;
+        width: 40px;
+        color: aqua;
+
+    }
+
+    .Reset-button{
+        background-color: rgb(171, 231, 171);
+        border-radius: 50%;
+        border: none;
+        margin-left: 140px;
+        cursor: pointer;
+       
+    }
+
+    .move-icon{
+        height: 80px;
+        width: 80px;
+        margin: 0 30px;
+    }

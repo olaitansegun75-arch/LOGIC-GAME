@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="styles-game.css"> 
+</head>
+
+<body>
+    <p> ROCK PAPER SCISSORS</p>
+    <button onclick="touchButton('Paper');" class="game-button"> <img src="C:\Users\olait\OneDrive\Desktop\Frontend Class\camera Roll\paper.png" class="btn"></button>  
+    <button onclick="touchButton('Rock');" class="game-button"> <img src="C:\Users\olait\OneDrive\Desktop\Frontend Class\camera Roll\rock.png" class="btn"> </button>
+    <button onclick="touchButton('Scissors');" class="game-button"> <img src="C:\Users\olait\OneDrive\Desktop\Frontend Class\camera Roll\scissors.png" class="btn"> </button>
+
+    <p class = "js-result"></p>
+    <p class = "js-moves"></p>
+    <p class = "js-score score"></p>
+
+    <p>
+    <button onclick="score.wins = 0;
+    score.losses = 0;
+    score.ties = 0;" class="Reset-button"> <img src="C:\Users\olait\OneDrive\Desktop\Frontend Class\camera Roll\reset.png" Class="restore"></button>
+    </p>
+
+    <script src="Script.js">
+    </script>
+</body>
+</html>
