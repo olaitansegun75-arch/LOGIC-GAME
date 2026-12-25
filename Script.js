@@ -61,9 +61,7 @@ function touchButton(playerMove) {
     updateScoreElement();
 
     document.querySelector(`.js-result`).innerHTML = result;
-    document.querySelector(`.js-moves`).innerHTML = `You <img src="./${playerMove.tolowercase()}.png" class="move-icon"> <img src="./${computerMove.tolowercase()}.png" class="move-icon"> Computer`;
-
-    }
+    document.querySelector(`.js-moves`).innerHTML = `You <img src="./${playerMove.toLowerCase()}.png" class="move-icon"> <img src="./${computerMove.toLowerCase()}.png" class="move-icon"> Computer`; }
 
     function updateScoreElement() {
     document.querySelector(`.js-score`).innerHTML = `Wins: ${score.wins}, Losses: ${score.losses}, Ties: ${score.ties}`;
